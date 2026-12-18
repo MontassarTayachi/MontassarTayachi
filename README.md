@@ -4,6 +4,7 @@
 
 **Software developer blending full-stack engineering, embedded systems and AI.**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-montassartayachi.me-000000?style=flat-square&logo=googlechrome&logoColor=white)](https://montassartayachi.me/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/montassar-tayachi-ab0190255)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/montassar.tayachi)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=flat-square&logo=facebook&logoColor=white)](https://facebook.com/montassar.tayachi)
