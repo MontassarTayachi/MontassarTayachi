@@ -80,15 +80,27 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MontassarTayachi&theme=dark&hide_border=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MontassarTayachi&theme=dark&hide_border=true&layout=compact" alt="Top languages" />
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=MontassarTayachi&theme=dark&hide_border=true" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=MontassarTayachi&hide_border=true&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=MontassarTayachi&hide_border=true&theme=default" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=MontassarTayachi&hide_border=true&theme=default" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MontassarTayachi&layout=compact&hide_border=true&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=MontassarTayachi&layout=compact&hide_border=true&theme=default" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MontassarTayachi&layout=compact&hide_border=true&theme=default" />
+</picture>
 
 </div>
 
 ---
 
 <div align="center">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/MontassarTayachi/MontassarTayachi/output/snake.svg" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MontassarTayachi/MontassarTayachi/output/snake.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MontassarTayachi/MontassarTayachi/output/snake-light.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/MontassarTayachi/MontassarTayachi/output/snake-light.svg" />
+</picture>
+
 </div>
